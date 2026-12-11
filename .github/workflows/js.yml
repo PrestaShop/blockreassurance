@@ -9,7 +9,7 @@ jobs:
                 # PS 8.2 : Node 16
                 # PS 9.1 : Node 20
                 # PS 9.2 : Node 20
-                node-versions: [ '16', '20' ]
+                node-versions: [ '16', '20', '26' ]
         steps:
             - name: Checkout
               uses: actions/checkout@v7

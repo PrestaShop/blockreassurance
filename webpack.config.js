@@ -48,7 +48,15 @@ module.exports = {
             },
           },
           'css-loader',
-          'sass-loader',
+          {
+            loader: 'sass-loader',
+            options: {
+              api: 'modern',
+              sassOptions: {
+                sourceMapIncludeSources: true,
+              },
+            },
+          },
         ],
       },
       {
