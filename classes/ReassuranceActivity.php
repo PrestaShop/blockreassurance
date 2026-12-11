@@ -106,10 +106,6 @@ class ReassuranceActivity extends ObjectModel
             }
         }
 
-        if ($type_link == 'undefined') {
-            $type_link = self::TYPE_LINK_NONE;
-        }
-
         $this->type_link = $type_link;
     }
 

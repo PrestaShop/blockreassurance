@@ -96,7 +96,7 @@ class Psreassurance
     private $dateAdd;
 
     /**
-     * @var \DateTime
+     * @var \DateTime|null
      *
      * @ORM\Column(name="date_upd", type="datetime", nullable=true)
      */
@@ -274,7 +274,7 @@ class Psreassurance
     /**
      * Get dateUpd.
      */
-    public function getDateUpd(): \DateTime
+    public function getDateUpd(): ?\DateTime
     {
         return $this->dateUpd;
     }

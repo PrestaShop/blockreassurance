@@ -94,9 +94,6 @@ class PsreassuranceFormDataHandler implements FormDataHandlerInterface
             $psreassurance->addPsreassuranceLang($psreassuranceLang);
         }
 
-        if ($type_link == 'undefined') {
-            $type_link = Psreassurance::TYPE_LINK_NONE;
-        }
         $psreassurance->setLinkType($type_link);
 
         $this->entityManager->persist($psreassurance);
@@ -133,9 +130,6 @@ class PsreassuranceFormDataHandler implements FormDataHandlerInterface
             }
         }
 
-        if ($type_link == 'undefined') {
-            $type_link = Psreassurance::TYPE_LINK_NONE;
-        }
         $psreassurance->setLinkType($type_link);
 
         $this->entityManager->persist($psreassurance);
