@@ -60,7 +60,7 @@ class PsreassuranceLang
     /**
      * @var string
      *
-     * @ORM\Column(name="link", type="string", nullable=true)
+     * @ORM\Column(name="link", type="string", nullable=false)
      */
     private $link;
 
